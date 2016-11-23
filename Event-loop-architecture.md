@@ -1,0 +1,1 @@
+This page describes the architecture and some aspects of the `curio`'s event loop.
