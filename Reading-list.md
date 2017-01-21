@@ -11,3 +11,5 @@ Some documents that we've found interesting and inspiring. Feel free to add to t
 * [Riak and Erlang/OTP (The Architecture of Open-Source Applications)](http://www.aosabook.org/en/riak.html) – Riak is a robust distributed database written in Erlang; this article talks about how its put together. Good example of how the ideas described in the papers above are applied in practice.
 
 * [Some thoughts on asynchronous API design in a post async/await world](https://vorpus.org/blog/some-thoughts-on-asynchronous-api-design-in-a-post-asyncawait-world/) – A general discussion contrasting the design principles underlying curio versus asyncio.
+
+* [Marketplace: Network-aware programming](http://www.ccs.neu.edu/home/tonyg/marketplace/) – A theoretical model + implementation of an approach to extending the classic actor model with a richer system for organizing complex collections of concurrent tasks.
